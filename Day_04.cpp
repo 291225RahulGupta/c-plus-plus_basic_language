@@ -194,37 +194,42 @@ int main(){
 
     // BITWISE OPERATORS
 
+    // int a = 6, b = 4;
+
+    // // (A) BINARY AND (&)
+    // cout<<"a&b is "<<(a&b)<<endl;
+
+    // // (B) BINARY OR (|)
+    // cout<<"a|b is "<<(a|b)<<endl;
+
+    // // (C) BINARY XOR (^)
+    // cout<<"a^b is "<<(a^b)<<endl;
+
+    // // (D) LEFT SHIFT (<<)
+    // int c = 6;
+    // cout<<"c<<2 is "<<(c<<2)<<endl;
+
+    // // (E) RIGHT SHIFT (>>)
+    // int d = 6;
+    // cout<<"d>>2 is "<<(d>>2)<<endl;
+
+    // // (F) ONE'S COMPLEMENT (~)
+    // int e  = 6;
+    // cout<<"~(e) is "<<(~(e))<<endl;
+
+    // ASSIGNMENT OPERATOR
+
     int a = 6, b = 4;
 
-    // (A) BINARY AND (&)
-    cout<<"a&b is "<<(a&b)<<endl;
+    // cout<<"a = "<<(a)<<endl;
 
-    // (B) BINARY OR (|)
-    cout<<"a|b is "<<(a|b)<<endl;
+    // cout<<"a+=b is "<<(a+=b)<<endl;
 
-    // (C) BINARY XOR (^)
-    cout<<"a^b is "<<(a^b)<<endl;
+    // cout<<"a-=b is "<<(a-=b)<<endl;
 
-    // (D) LEFT SHIFT (<<)
-    int c = 6;
-    cout<<"c<<2 is "<<(c<<2)<<endl;
+    // cout<<"a*=b is "<<(a*=b)<<endl;
 
-    // (E) RIGHT SHIFT (>>)
-    int d = 6;
-    cout<<"d>>2 is "<<(d>>2)<<endl;
-
-    // (F) ONE'S COMPLEMENT (~)
-    int e  = 6;
-    cout<<"~(e) is "<<(~(e))<<endl;
-
-
-    
-    
-    
-
-    
-
-    
+    // cout<<"a/=b is "<<(a/=b)<<endl;
 
     return 0;
 }
