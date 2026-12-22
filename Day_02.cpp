@@ -141,12 +141,20 @@ int main()
     // cout<<"CoderArmy"<<endl;
 
     // print n natural number
+    // int n;
+    // cout<<"Enter the value of n upto which you natural number: ";
+    // cin>>n;
+
+    // for(int i=1;i<=n;i++)
+    // cout<<i<<" ";
+
+    // print squares of n natural number
     int n;
-    cout<<"Enter the value of n upto which you natural number: ";
+    cout<<"Enter the value of n upto which you want squares: ";
     cin>>n;
 
     for(int i=1;i<=n;i++)
-    cout<<i<<" ";
+    cout<<i*i<<" ";
 
     return 0;
 };
