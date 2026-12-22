@@ -175,6 +175,24 @@ int main(){
 
     // cout<<"a!=b is "<<(a!=b)<<endl;
 
+
+    // LOGICAL OPERATORS
+
+    int a = 6 , b = 10;
+
+    // (A) LOGICAL OR (||)
+
+    cout<<"a||b is "<<(a or b)<<endl;
+
+    // (B) LOGICAL AND (&&)
+
+    cout<<"a&&b is "<<(a and b)<<endl;
+
+    // (C) LOGICAL NOT (!)
+
+    cout<<"!a is "<<(!a)<<endl;
+
+
     
     
     
