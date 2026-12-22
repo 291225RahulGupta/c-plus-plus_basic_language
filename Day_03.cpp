@@ -198,17 +198,38 @@ int main(){
 
     // Another logic pattern printing (8)
 
-    char c = 'a';
+    // char c = 'a';
+
+    // for(int row=1;row<=5;row++){
+    //     for(int col=1;col<=5;col++){
+    //         cout<<c<<" ";
+    //         c = c+1;
+    //     }
+    //     c = 'a';
+    //     cout<<endl;
+    // }
+
+    // pattern printing (9)
+
+    // int num = 1;
+
+    // for(int row=1;row<=5;row++){
+    //     for(int col=1;col<=5;col++){
+    //         cout<<num<<" ";
+    //         num += 1;
+    //     }
+    //     cout<<endl;
+    // }
+
+    // Another logic pattern printing (9)
 
     for(int row=1;row<=5;row++){
         for(int col=1;col<=5;col++){
-            cout<<c<<" ";
-            c = c+1;
+            cout<<(row-1)*5+col<<" ";
         }
-        c = 'a';
         cout<<endl;
     }
-    
+
 
     return 0;
 }
