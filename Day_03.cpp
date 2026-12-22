@@ -289,8 +289,17 @@ int main(){
 
     // pattern printing (16)
 
+    // for(int row=5;row>=1;row--){
+    //     for(int col=1;col<=row;col++){
+    //         cout<<col<<" ";
+    //     }
+    //     cout<<endl;
+    // }
+
+    // pattern printing (17)
+
     for(int row=5;row>=1;row--){
-        for(int col=1;col<=row;col++){
+        for(int col=5;col>=row;col--){
             cout<<col<<" ";
         }
         cout<<endl;
