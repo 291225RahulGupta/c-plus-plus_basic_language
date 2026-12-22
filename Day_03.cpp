@@ -134,9 +134,18 @@ int main(){
 
     // pattern printing (2)
 
+    // for(int row=1;row<=5;row++){
+    //     for(int col=1;col<=5;col++){
+    //         cout<<"10"<<" ";
+    //     }
+    //     cout<<endl;
+    // }
+
+    // pattern printing (3)
+
     for(int row=1;row<=5;row++){
         for(int col=1;col<=5;col++){
-            cout<<"10"<<" ";
+            cout<<row<<" ";
         }
         cout<<endl;
     }
