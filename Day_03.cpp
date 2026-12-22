@@ -55,15 +55,23 @@ int main(){
 
     // sum of n natural number
 
-    int n, sum = 0;
+    // int n, sum = 0;
 
+    // cout<<"Enter the number: ";
+    // cin>>n;
+
+    // for(int i=1;i<=n;i++){
+    //     sum += i;
+    // }
+    // cout<<sum;
+
+    // Another method of sum of n natural number
+
+    int n;
     cout<<"Enter the number: ";
     cin>>n;
 
-    for(int i=1;i<=n;i++){
-        sum += i;
-    }
-    cout<<sum;
+    cout<<(n*(n+1))/2;
 
     return 0;
 };
