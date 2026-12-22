@@ -69,15 +69,35 @@ int main(){
 
     // (e) MODULO
 
-    int a,b;
+    // int a,b;
     
-    cout<<"Enter the first number: ";
+    // cout<<"Enter the first number: ";
+    // cin>>a;
+
+    // cout<<"Enter the second number: ";
+    // cin>>b;
+
+    // cout<<"MODULO: "<<a%b;
+
+    // UNARY OPERATORS
+
+    // (a) Post Increment
+
+    int a;
+    cout<<"Enter the number: ";
     cin>>a;
 
-    cout<<"Enter the second number: ";
+    cout<<a++<<endl;
+    cout<<a<<endl;
+
+    float b;
+    cout<<"Enter the number: ";
     cin>>b;
 
-    cout<<"MODULO: "<<a%b;
+    cout<<b++<<endl;
+    cout<<b<<endl;
+
+    
 
     return 0;
 }
