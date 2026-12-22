@@ -15,16 +15,28 @@ int main()
     // cout<<"Sum of two number: "<<a+b;
 
     // package accept or rejected
-    int package;
-    cout<<"Enter your package in Lakh: ";
-    cin>>package;
+    // int package;
+    // cout<<"Enter your package in Lakh: ";
+    // cin>>package;
 
-    if(package>=10)
-    {
-        cout<<"Accept";
+    // if(package>=10)
+    // {
+    //     cout<<"Accept";
+    // }
+    // else{
+    //     cout<<"Rejected";
+    // }
+
+    // mark grading system
+    int marks;
+    cout<<"Enter the marks obtained: ";
+    cin>>marks;
+
+    if(marks>=33){
+        cout<<"pass";
     }
     else{
-        cout<<"Rejected";
+        cout<<"fail";
     }
 
     return 0;
