@@ -87,24 +87,42 @@ int main(){
 
     // prime number
 
-    int num;
+    // int num;
     
-    cout<<"Enter the number: ";
-    cin>>num;
+    // cout<<"Enter the number: ";
+    // cin>>num;
 
-    if(num<2){
-        cout<<num<<" is not a prime number.";
-    }
-    else{
-        for(int i=2;i<num;i++){
-            if(num%i==0){
-                cout<<num<<" is not a prime number.";
-                return 0;
-            }
-        }
-        cout<<num<<" is a prime number.";
+    // if(num<2){
+    //     cout<<num<<" is not a prime number.";
+    // }
+    // else{
+    //     for(int i=2;i<num;i++){
+    //         if(num%i==0){
+    //             cout<<num<<" is not a prime number.";
+    //             return 0;
+    //         }
+    //     }
+    //     cout<<num<<" is a prime number.";
         
+    // }
+
+    // fibonacci series
+
+    int a = 0 , b = 1 , c;
+
+    int n;
+    cout<<"Enter Number of terms: ";
+    cin>>n;
+
+    cout<<a<<" "<<b<<" ";
+
+    for(int i=1;i<=7;i++){
+        c = a+b;
+        cout<<c<<" ";
+        a = b;
+        b = c;
     }
+
 
 
     return 0;
