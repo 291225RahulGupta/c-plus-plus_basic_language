@@ -189,12 +189,26 @@ int main(){
 
     // pattern printing (8)
 
+    // for(int row=1;row<=5;row++){
+    //     for(char col='a';col<='e';col++){
+    //         cout<<col<<" ";
+    //     }
+    //     cout<<endl;
+    // }
+
+    // Another logic pattern printing (8)
+
+    char c = 'a';
+
     for(int row=1;row<=5;row++){
-        for(char col='a';col<='e';col++){
-            cout<<col<<" ";
+        for(int col=1;col<=5;col++){
+            cout<<c<<" ";
+            c = c+1;
         }
+        c = 'a';
         cout<<endl;
     }
+    
 
     return 0;
 }
