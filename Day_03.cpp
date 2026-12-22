@@ -319,12 +319,24 @@ int main(){
 
     // pattern printing (19)
 
+    // for(int row=1;row<=5;row++){
+    //     for(int col=1;col<=(5-row);col++){
+    //         cout<<" "<<" ";
+    //     }
+    //     for(int col=1;col<=row;col++){
+    //         cout<<row<<" ";
+    //     }
+    //     cout<<endl;
+    // }
+
+    // pattern printing (20)
+
     for(int row=1;row<=5;row++){
         for(int col=1;col<=(5-row);col++){
             cout<<" "<<" ";
         }
         for(int col=1;col<=row;col++){
-            cout<<row<<" ";
+            cout<<col<<" ";
         }
         cout<<endl;
     }
