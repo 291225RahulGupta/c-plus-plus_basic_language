@@ -115,18 +115,34 @@ int main(){
     
     // (c) Post Decrement
 
+    // int a;
+    // cout<<"Enter the number: ";
+    // cin>>a;
+
+    // cout<<a--<<endl;
+    // cout<<a<<endl;
+
+    // float b;
+    // cout<<"Enter the number: ";
+    // cin>>b;
+
+    // cout<<b--<<endl;
+    // cout<<b<<endl;
+
+    // (a) Pre Increment
+
     int a;
     cout<<"Enter the number: ";
     cin>>a;
 
-    cout<<a--<<endl;
+    cout<<--a<<endl;
     cout<<a<<endl;
 
     float b;
     cout<<"Enter the number: ";
     cin>>b;
 
-    cout<<b--<<endl;
+    cout<<--b<<endl;
     cout<<b<<endl;
 
     return 0;
