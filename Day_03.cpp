@@ -108,23 +108,33 @@ int main(){
 
     // fibonacci series
 
-    int a = 0 , b = 1 , c;
+    // int a = 0 , b = 1 , c;
 
-    int n;
-    cout<<"Enter Number of terms: ";
-    cin>>n;
+    // int n;
+    // cout<<"Enter Number of terms: ";
+    // cin>>n;
 
-    cout<<a<<" "<<b<<" ";
+    // cout<<a<<" "<<b<<" ";
 
-    for(int i=1;i<=7;i++){
-        c = a+b;
-        cout<<c<<" ";
-        a = b;
-        b = c;
+    // for(int i=1;i<=7;i++){
+    //     c = a+b;
+    //     cout<<c<<" ";
+    //     a = b;
+    //     b = c;
+    // }
+
+    // pattern printing (1)
+
+    for(int row=1;row<=5;row++){
+        for(int col=1;col<=5;col++){
+            cout<<"*"<<" ";
+        }
+        cout<<endl;
     }
+
 
 
 
     return 0;
 }
-     
+   
