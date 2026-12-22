@@ -58,7 +58,7 @@ int main()
 
     // break / continue
 
-    int n = 20, i = 1;
+    // int n = 20, i = 1;
 
     // while(i<=n)
     // {
@@ -80,6 +80,18 @@ int main()
     //     cout<<i<<" ";
     //     i++;
     // }
+
+    int n = 19, i = 1;
+    while(i<=n)
+    {
+        if(n%4==0)
+        {
+            i++;
+            continue;
+        }
+        cout<<i<<" ";
+        i++;
+    }
 
 
     return 0;
