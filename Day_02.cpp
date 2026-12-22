@@ -79,18 +79,30 @@ int main()
     // }
 
     // Number is postive, negative, zero
-    int num;
-    cout<<"Enter number: ";
-    cin>>num;
+    // int num;
+    // cout<<"Enter number: ";
+    // cin>>num;
     
-    if(num>0){
-        cout<<"Positive Number";
-    }
-    else if(num<0){
-        cout<<"Negative Number";
+    // if(num>0){
+    //     cout<<"Positive Number";
+    // }
+    // else if(num<0){
+    //     cout<<"Negative Number";
+    // }
+    // else{
+    //     cout<<"Zero";
+    // }
+
+    // character is vowel or not
+    char c;
+    cout<<"Enter a character in small: ";
+    cin>>c;
+
+    if(c=='a' || c=='e' || c=='i' || c=='o' || c=='u'){
+        cout<<"vowel";
     }
     else{
-        cout<<"Zero";
+        cout<<"constant";
     }
 
     return 0;
