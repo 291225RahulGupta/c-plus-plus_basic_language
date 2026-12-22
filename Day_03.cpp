@@ -30,12 +30,30 @@ int main(){
 
     // print table of n number
 
-    int n;
-    cout<<"Enter the table number: ";
-    cin>>n;
+    // int n;
+    // cout<<"Enter the table number: ";
+    // cin>>n;
 
-    for(int i=1;i<=10;i++)
-    cout<<n<<"*"<<i<<"="<<n*i<<endl;
+    // for(int i=1;i<=10;i++)
+    // cout<<n<<"*"<<i<<"="<<n*i<<endl;
+
+    // calculate the power of a number
+
+    // int num,pow;
+    // cout<<"Enter the number: ";
+    // cin>>num;
+
+    // cout<<"Enter the power: ";
+    // cin>>pow;
+
+    // int n = num;
+
+    // for(int i=1;i<pow;i++){
+    //     num = num*n;
+    // }
+    // cout<<num;
+
+    
 
     return 0;
 };
