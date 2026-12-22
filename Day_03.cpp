@@ -53,7 +53,17 @@ int main(){
     // }
     // cout<<num;
 
-    
+    // sum of n natural number
+
+    int n, sum = 0;
+
+    cout<<"Enter the number: ";
+    cin>>n;
+
+    for(int i=1;i<=n;i++){
+        sum += i;
+    }
+    cout<<sum;
 
     return 0;
 };
