@@ -11,8 +11,15 @@ int main(){
 
     // print alaphabets from a to z
 
-    for(char c = 'a'; c<='z'; c++){
-        cout<<c<<" ";
+
+    // for(char c = 'a';c<='z';c++){
+    //     cout<<c<<" ";
+    // }
+
+    // print numbers from 10 to 1
+
+    for(int i=10;i>=1;i--){
+        cout<<i<<" ";
     }
 
     return 0;
