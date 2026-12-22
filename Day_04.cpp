@@ -131,19 +131,57 @@ int main(){
 
     // (a) Pre Increment
 
-    int a;
-    cout<<"Enter the number: ";
-    cin>>a;
+    // int a;
+    // cout<<"Enter the number: ";
+    // cin>>a;
 
-    cout<<--a<<endl;
-    cout<<a<<endl;
+    // cout<<--a<<endl;
+    // cout<<a<<endl;
 
-    float b;
-    cout<<"Enter the number: ";
-    cin>>b;
+    // float b;
+    // cout<<"Enter the number: ";
+    // cin>>b;
 
-    cout<<--b<<endl;
-    cout<<b<<endl;
+    // cout<<--b<<endl;
+    // cout<<b<<endl;
+
+    // RELATIONAL OPERATORS
+
+    // int a = 6,b = 4;
+
+    // cout<<"a==b is "<<(a==b)<<endl;
+
+    // cout<<"a>b is "<<(a>b)<<endl;
+
+    // cout<<"a>=b is "<<(a>=b)<<endl;
+
+    // cout<<"a<b is "<<(a<b)<<endl;
+
+    // cout<<"a<=b is "<<(a<=b)<<endl;
+
+    // cout<<"a!=b is "<<(a!=b)<<endl;
+
+    // float a = 6.0,b = 6;
+
+    // cout<<"a==b is "<<(a==b)<<endl;
+
+    // cout<<"a>b is "<<(a>b)<<endl;
+
+    // cout<<"a>=b is "<<(a>=b)<<endl;
+
+    // cout<<"a<b is "<<(a<b)<<endl;
+
+    // cout<<"a<=b is "<<(a<=b)<<endl;
+
+    // cout<<"a!=b is "<<(a!=b)<<endl;
+
+    
+    
+    
+
+    
+
+    
 
     return 0;
 }
