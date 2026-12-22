@@ -268,13 +268,22 @@ int main(){
 
     // pattern printing (14)
 
-    char c = 'a';
+    // char c = 'a';
+
+    // for(int row=1;row<=5;row++){
+    //     for(int col=1;col<=row;col++){
+    //         cout<<c<<" ";
+    //     }
+    //     c += 1;
+    //     cout<<endl;
+    // }
+
+    // pattern printing (15)
 
     for(int row=1;row<=5;row++){
-        for(int col=1;col<=row;col++){
-            cout<<c<<" ";
+        for(int col=5;col>=row;col--){
+            cout<<"*"<<" ";
         }
-        c += 1;
         cout<<endl;
     }
 
