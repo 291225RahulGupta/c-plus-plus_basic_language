@@ -81,16 +81,55 @@ int main()
     //     i++;
     // }
 
-    int n = 19, i = 1;
-    while(i<=n)
+    // int n = 19, i = 1;
+    // while(i<=n)
+    // {
+    //     if(n%4==0)
+    //     {
+    //         i++;
+    //         continue;
+    //     }
+    //     cout<<i<<" ";
+    //     i++;
+    // }
+
+    //  switch
+
+    // int i;
+    // cout<<"Enter the number: ";
+    // cin>>i;
+
+    // switch(i)
+    // {
+    //     case 1:
+    //     {
+    //         cout<<"mohit";
+    //         break;
+    //     }
+    //     case 2:
+    //     {
+    //         cout<<"sohit";
+    //         break;
+    //     }
+    //     default: 
+    //     {
+    //         cout<<"rohit";
+    //     }
+    // }
+
+    char name = 'd';
+    switch(name)
     {
-        if(n%4==0)
+        case 'a':
         {
-            i++;
-            continue;
+            cout<<"Hello";
+            break;
         }
-        cout<<i<<" ";
-        i++;
+        case 'd':
+        {
+            cout<<"Nope";
+            break;
+        }
     }
 
 
