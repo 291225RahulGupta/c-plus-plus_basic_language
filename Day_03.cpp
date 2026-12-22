@@ -241,9 +241,18 @@ int main(){
 
     // pattern printing (11)
 
+    // for(int row=1;row<=5;row++){
+    //     for(int col=1;col<=row;col++){
+    //         cout<<col<<" ";
+    //     }
+    //     cout<<endl;
+    // }
+
+    // pattern printing (12)
+
     for(int row=1;row<=5;row++){
         for(int col=1;col<=row;col++){
-            cout<<col<<" ";
+            cout<<row<<" ";
         }
         cout<<endl;
     }
