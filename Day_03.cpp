@@ -250,9 +250,18 @@ int main(){
 
     // pattern printing (12)
 
+    // for(int row=1;row<=5;row++){
+    //     for(int col=1;col<=row;col++){
+    //         cout<<row<<" ";
+    //     }
+    //     cout<<endl;
+    // }
+
+    // pattern printing (13)
+
     for(int row=1;row<=5;row++){
-        for(int col=1;col<=row;col++){
-            cout<<row<<" ";
+        for(int col=row;col>=1;col--){
+            cout<<col<<" ";
         }
         cout<<endl;
     }
