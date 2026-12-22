@@ -178,19 +178,44 @@ int main(){
 
     // LOGICAL OPERATORS
 
-    int a = 6 , b = 10;
+    // int a = 6 , b = 10;
 
-    // (A) LOGICAL OR (||)
+    // // (A) LOGICAL OR (||)
 
-    cout<<"a||b is "<<(a or b)<<endl;
+    // cout<<"a||b is "<<(a or b)<<endl;
 
-    // (B) LOGICAL AND (&&)
+    // // (B) LOGICAL AND (&&)
 
-    cout<<"a&&b is "<<(a and b)<<endl;
+    // cout<<"a&&b is "<<(a and b)<<endl;
 
-    // (C) LOGICAL NOT (!)
+    // // (C) LOGICAL NOT (!)
 
-    cout<<"!a is "<<(!a)<<endl;
+    // cout<<"!a is "<<(!a)<<endl;
+
+    // BITWISE OPERATORS
+
+    int a = 6, b = 4;
+
+    // (A) BINARY AND (&)
+    cout<<"a&b is "<<(a&b)<<endl;
+
+    // (B) BINARY OR (|)
+    cout<<"a|b is "<<(a|b)<<endl;
+
+    // (C) BINARY XOR (^)
+    cout<<"a^b is "<<(a^b)<<endl;
+
+    // (D) LEFT SHIFT (<<)
+    int c = 6;
+    cout<<"c<<2 is "<<(c<<2)<<endl;
+
+    // (E) RIGHT SHIFT (>>)
+    int d = 6;
+    cout<<"d>>2 is "<<(d>>2)<<endl;
+
+    // (F) ONE'S COMPLEMENT (~)
+    int e  = 6;
+    cout<<"~(e) is "<<(~(e))<<endl;
 
 
     
