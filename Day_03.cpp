@@ -170,9 +170,19 @@ int main(){
 
     // pattern printing (6)
 
+    // for(int row=1;row<=5;row++){
+    //     for(int col=1;col<=5;col++){
+    //         cout<<col*col<<" ";
+    //     }
+    //     cout<<endl;
+    // }
+
+    // pattern printing (7)
+
     for(int row=1;row<=5;row++){
+        char c = 'a'+(row-1);
         for(int col=1;col<=5;col++){
-            cout<<col*col<<" ";
+            cout<<c<<" ";
         }
         cout<<endl;
     }
