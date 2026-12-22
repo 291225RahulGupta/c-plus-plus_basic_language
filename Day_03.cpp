@@ -152,8 +152,17 @@ int main(){
 
     // pattern printing (4)
 
+    // for(int row=1;row<=5;row++){
+    //     for(int col=1;col<=5;col++){
+    //         cout<<col<<" ";
+    //     }
+    //     cout<<endl;
+    // }
+
+    // pattern printing (5)
+
     for(int row=1;row<=5;row++){
-        for(int col=1;col<=5;col++){
+        for(int col=5;col>=1;col--){
             cout<<col<<" ";
         }
         cout<<endl;
