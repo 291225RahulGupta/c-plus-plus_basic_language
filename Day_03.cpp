@@ -67,11 +67,23 @@ int main(){
 
     // Another method of sum of n natural number
 
-    int n;
+    // int n;
+    // cout<<"Enter the number: ";
+    // cin>>n;
+
+    // cout<<(n*(n+1))/2;
+
+    // factorial of a number
+    
+    int n, fact = 1;
+
     cout<<"Enter the number: ";
     cin>>n;
 
-    cout<<(n*(n+1))/2;
+    for(int i=1;i<=n;i++){
+        fact *= i;
+    }
+    cout<<fact;
 
     return 0;
 };
