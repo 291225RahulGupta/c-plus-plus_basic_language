@@ -24,8 +24,18 @@ int main(){
 
     // print numbers from 1 to 50 by jumping 3
 
-    for(int i=1;i<=50;i=i+3)
-    cout<<i<<" ";
+    // for(int i=1;i<=50;i=i+3)
+    // cout<<i<<" ";
+
+
+    // print table of n number
+
+    int n;
+    cout<<"Enter the table number: ";
+    cin>>n;
+
+    for(int i=1;i<=10;i++)
+    cout<<n<<"*"<<i<<"="<<n*i<<endl;
 
     return 0;
 };
