@@ -21,6 +21,18 @@ int main(){
 
     // (b) SUBTRACTION
 
+    // float a,b;
+
+    // cout<<"Enter the first number: ";
+    // cin>>a;
+
+    // cout<<"Enter the second number: ";
+    // cin>>b;
+
+    // cout<<"SUBTRACTION: "<<a-b;
+
+    // (c) MULTIPLICATION
+
     float a,b;
 
     cout<<"Enter the first number: ";
@@ -29,7 +41,7 @@ int main(){
     cout<<"Enter the second number: ";
     cin>>b;
 
-    cout<<"SUBTRACTION: "<<a-b;
+    cout<<"MULTIPLICATION: "<<a*b;
 
     return 0;
 }
