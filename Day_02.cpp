@@ -94,16 +94,39 @@ int main()
     // }
 
     // character is vowel or not
-    char c;
-    cout<<"Enter a character in small: ";
-    cin>>c;
+    // char c;
+    // cout<<"Enter a character in small: ";
+    // cin>>c;
 
-    if(c=='a' || c=='e' || c=='i' || c=='o' || c=='u'){
-        cout<<"vowel";
-    }
-    else{
-        cout<<"constant";
-    }
+    // if(c=='a' || c=='e' || c=='i' || c=='o' || c=='u'){
+    //     cout<<"vowel";
+    // }
+    // else{
+    //     cout<<"constant";
+    // }
+
+    // print weekdays with number
+
+    int num;
+    cout<<"Enter the number: ";
+    cin>>num;
+
+    if(num==1)
+    cout<<"1. Monday";
+    else if(num==2)
+    cout<<"2. Tuesday";
+    else if(num==3)
+    cout<<"3. Wednesday";
+    else if(num==4)
+    cout<<"4. Thursday";
+    else if(num==5)
+    cout<<"5. Friday";
+    else if(num==6)
+    cout<<"6. Saturday";
+    else if(num==7)
+    cout<<"7. Sunday";
+    else
+    cout<<"Enter the valid number";
 
     return 0;
 };
