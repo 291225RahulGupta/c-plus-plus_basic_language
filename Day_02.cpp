@@ -55,16 +55,28 @@ int main()
     // }
 
     // check a number is even or odd
-    int num;
-    cout<<"Enter the number: ";
-    cin>>num;
+    // int num;
+    // cout<<"Enter the number: ";
+    // cin>>num;
 
-    if(num%2==0){
-        cout<<"Even Number";
+    // if(num%2==0){
+    //     cout<<"Even Number";
+    // }
+    // else{
+    //     cout<<"Odd Number";
+    // }
+
+    // voter eligibility
+    int age;
+    cout<<"Enter your age: ";
+    cin>>age;
+
+    if(age>=18){
+        cout<<"Eligible for vote";
     }
     else{
-        cout<<"Odd Number";
+        cout<<"Not Eligible for vote";
     }
-    
+
     return 0;
 };
