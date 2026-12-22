@@ -149,12 +149,16 @@ int main()
     // cout<<i<<" ";
 
     // print squares of n natural number
-    int n;
-    cout<<"Enter the value of n upto which you want squares: ";
-    cin>>n;
+    // int n;
+    // cout<<"Enter the value of n upto which you want squares: ";
+    // cin>>n;
 
-    for(int i=1;i<=n;i++)
-    cout<<i*i<<" ";
+    // for(int i=1;i<=n;i++)
+    // cout<<i*i<<" ";
+
+    // print all even numbers upto 20
+    // for(int i=2;i<=20;i=i+2)
+    // cout<<i<<" ";
 
     return 0;
 };
