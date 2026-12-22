@@ -298,9 +298,21 @@ int main(){
 
     // pattern printing (17)
 
-    for(int row=5;row>=1;row--){
-        for(int col=5;col>=row;col--){
-            cout<<col<<" ";
+    // for(int row=5;row>=1;row--){
+    //     for(int col=5;col>=row;col--){
+    //         cout<<col<<" ";
+    //     }
+    //     cout<<endl;
+    // }
+
+    // pattern printing (18)
+
+    for(int row=1;row<=5;row++){
+        for(int col=1;col<=(5-row);col++){
+            cout<<" "<<" ";
+        }
+        for(int col=1;col<=row;col++){
+            cout<<"*"<<" ";
         }
         cout<<endl;
     }
