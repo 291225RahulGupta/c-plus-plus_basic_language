@@ -359,12 +359,24 @@ int main(){
 
     // Another logic of pattern printing (21)
 
+    // for(int row=1;row<=5;row++){
+    //     for(int col=1;col<=(5-row);col++){
+    //         cout<<" "<<" ";
+    //     }
+    //     for(char c = 'A';c<=('A'+row-1);c++){
+    //         cout<<c<<" ";
+    //     }
+    //     cout<<endl;
+    // }
+
+    // pattern printing (22)
+
     for(int row=1;row<=5;row++){
         for(int col=1;col<=(5-row);col++){
             cout<<" "<<" ";
         }
-        for(char c = 'A';c<=('A'+row-1);c++){
-            cout<<c<<" ";
+        for(int col=row;col>=1;col--){
+            cout<<col<<" ";
         }
         cout<<endl;
     }
