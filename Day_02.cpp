@@ -137,8 +137,16 @@ int main()
     // cout<<i*i<<endl;
 
     // print CoderArmy 10 times
-    for(int i=0;i<10;i++)
-    cout<<"CoderArmy"<<endl;
+    // for(int i=0;i<10;i++)
+    // cout<<"CoderArmy"<<endl;
+
+    // print n natural number
+    int n;
+    cout<<"Enter the value of n upto which you natural number: ";
+    cin>>n;
+
+    for(int i=1;i<=n;i++)
+    cout<<i<<" ";
 
     return 0;
 };
