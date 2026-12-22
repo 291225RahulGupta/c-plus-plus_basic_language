@@ -15,12 +15,27 @@ int main()
 
     // print Multiplication Table
 
-    int n = 18, i = 1;
+    // int n = 18, i = 1;
 
-    while(i<=10)
+    // while(i<=10)
+    // {
+    //     cout<<n<<"*"<<i<<"="<<n*i<<endl;
+    //     i+=1;
+    // }
+
+    // WAP to find factors of a number
+
+    int n, i = 1;
+    cout<<"Enter the number: ";
+    cin>>n;
+
+    while(i<=n)
     {
-        cout<<n<<"*"<<i<<"="<<n*i<<endl;
-        i+=1;
+        if(n%i==0)
+        {
+            cout<<i<<" ";
+        }
+        i++;
     }
 
 
