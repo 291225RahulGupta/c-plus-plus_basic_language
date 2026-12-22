@@ -343,17 +343,29 @@ int main(){
 
     // pattern printing (21)
 
-    char c = 'A';
+    // char c = 'A';
+
+    // for(int row=1;row<=5;row++){
+    //     for(int col=1;col<=(5-row);col++){
+    //         cout<<" "<<" ";
+    //     }
+    //     for(int col=1;col<=row;col++){
+    //         cout<<c<<" ";
+    //         c += 1;
+    //     }
+    //     c = 'A';
+    //     cout<<endl;
+    // }
+
+    // Another logic of pattern printing (21)
 
     for(int row=1;row<=5;row++){
         for(int col=1;col<=(5-row);col++){
             cout<<" "<<" ";
         }
-        for(int col=1;col<=row;col++){
+        for(char c = 'A';c<=('A'+row-1);c++){
             cout<<c<<" ";
-            c += 1;
         }
-        c = 'A';
         cout<<endl;
     }
 
