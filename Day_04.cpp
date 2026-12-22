@@ -33,6 +33,18 @@ int main(){
 
     // (c) MULTIPLICATION
 
+    // float a,b;
+
+    // cout<<"Enter the first number: ";
+    // cin>>a;
+
+    // cout<<"Enter the second number: ";
+    // cin>>b;
+
+    // cout<<"MULTIPLICATION: "<<a*b;
+
+    // (d) DIVISON
+
     float a,b;
 
     cout<<"Enter the first number: ";
@@ -41,7 +53,19 @@ int main(){
     cout<<"Enter the second number: ";
     cin>>b;
 
-    cout<<"MULTIPLICATION: "<<a*b;
+    cout<<"DIVISON: "<<a/b;
+
+    cout<<endl;
+
+    int c,d;
+
+    cout<<"Enter the first number: ";
+    cin>>c;
+
+    cout<<"Enter the second number: ";
+    cin>>d;
+
+    cout<<"DIVISON: "<<c/d;
 
     return 0;
 }
