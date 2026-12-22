@@ -25,19 +25,27 @@ int main()
 
     // WAP to find factors of a number
 
-    int n, i = 1;
-    cout<<"Enter the number: ";
-    cin>>n;
+    // int n, i = 1;
+    // cout<<"Enter the number: ";
+    // cin>>n;
 
-    while(i<=n)
-    {
-        if(n%i==0)
-        {
-            cout<<i<<" ";
-        }
+    // while(i<=n)
+    // {
+    //     if(n%i==0)
+    //     {
+    //         cout<<i<<" ";
+    //     }
+    //     i++;
+    // }
+
+    // WAP to print numbers from 1 to n
+
+    int n = 8, i = 1;
+    
+    do{
+        cout<<i<<" ";
         i++;
-    }
-
+    }while(i<=n);
 
     return 0;
 };
