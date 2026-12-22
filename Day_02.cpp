@@ -107,26 +107,31 @@ int main()
 
     // print weekdays with number
 
-    int num;
-    cout<<"Enter the number: ";
-    cin>>num;
+    // int num;
+    // cout<<"Enter the number: ";
+    // cin>>num;
 
-    if(num==1)
-    cout<<"1. Monday";
-    else if(num==2)
-    cout<<"2. Tuesday";
-    else if(num==3)
-    cout<<"3. Wednesday";
-    else if(num==4)
-    cout<<"4. Thursday";
-    else if(num==5)
-    cout<<"5. Friday";
-    else if(num==6)
-    cout<<"6. Saturday";
-    else if(num==7)
-    cout<<"7. Sunday";
-    else
-    cout<<"Enter the valid number";
+    // if(num==1)
+    // cout<<"1. Monday";
+    // else if(num==2)
+    // cout<<"2. Tuesday";
+    // else if(num==3)
+    // cout<<"3. Wednesday";
+    // else if(num==4)
+    // cout<<"4. Thursday";
+    // else if(num==5)
+    // cout<<"5. Friday";
+    // else if(num==6)
+    // cout<<"6. Saturday";
+    // else if(num==7)
+    // cout<<"7. Sunday";
+    // else
+    // cout<<"Enter the valid number";
+
+    // print numbers from 1 to 5
+    for(int i=1;i<=5;i++)
+    cout<<i<<endl;
+
 
     return 0;
 };
