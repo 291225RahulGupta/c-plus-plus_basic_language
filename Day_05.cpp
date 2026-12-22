@@ -49,12 +49,38 @@ int main()
 
     // WAP to print sum of n natural number
 
-    int n = 10, i = 1, sum = 0;
-    do{
-        sum += i;
-        i++;
-    }while(i<=n);
-    cout<<sum;
+    // int n = 10, i = 1, sum = 0;
+    // do{
+    //     sum += i;
+    //     i++;
+    // }while(i<=n);
+    // cout<<sum;
+
+    // break / continue
+
+    int n = 20, i = 1;
+
+    // while(i<=n)
+    // {
+    //     if(i==8)
+    //     {
+    //         break;
+    //     }
+    //     cout<<i<<" ";
+    //     i++;
+    // }
+
+    //     while(i<=n)
+    // {
+    //     if(i==8)
+    //     {
+    //         i++;
+    //         continue;      first update then continue otherwise no output
+    //     }
+    //     cout<<i<<" ";
+    //     i++;
+    // }
+
 
     return 0;
 };
