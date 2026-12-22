@@ -28,15 +28,30 @@ int main()
     // }
 
     // mark grading system
-    int marks;
-    cout<<"Enter the marks obtained: ";
-    cin>>marks;
+    // int marks;
+    // cout<<"Enter the marks obtained: ";
+    // cin>>marks;
 
-    if(marks>=33){
-        cout<<"pass";
+    // if(marks>=33){
+    //     cout<<"pass";
+    // }
+    // else{
+    //     cout<<"fail";
+    // }
+
+    // compare two variable 
+    int a,b;
+    cout<<"Enter the first number: ";
+    cin>>a;
+
+    cout<<"Enter the second number: ";
+    cin>>b;
+
+    if(a>b){
+        cout<<"First Number is Larger";
     }
     else{
-        cout<<"fail";
+        cout<<"Second Number is Larger";
     }
 
     return 0;
