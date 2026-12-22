@@ -18,9 +18,14 @@ int main(){
 
     // print numbers from 10 to 1
 
-    for(int i=10;i>=1;i--){
-        cout<<i<<" ";
-    }
+    // for(int i=10;i>=1;i--){
+    //     cout<<i<<" ";
+    // }
+
+    // print numbers from 1 to 50 by jumping 3
+
+    for(int i=1;i<=50;i=i+3)
+    cout<<i<<" ";
 
     return 0;
 };
