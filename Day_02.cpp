@@ -133,9 +133,12 @@ int main()
     // cout<<i<<endl;
 
     // print squares from 1 to 10
-    for(int i=1;i<=10;i++)
-    cout<<i*i<<endl;
+    // for(int i=1;i<=10;i++)
+    // cout<<i*i<<endl;
 
+    // print CoderArmy 10 times
+    for(int i=0;i<10;i++)
+    cout<<"CoderArmy"<<endl;
 
     return 0;
 };
