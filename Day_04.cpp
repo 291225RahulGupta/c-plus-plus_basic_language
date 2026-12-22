@@ -45,27 +45,39 @@ int main(){
 
     // (d) DIVISON
 
-    float a,b;
+    // float a,b;
 
+    // cout<<"Enter the first number: ";
+    // cin>>a;
+
+    // cout<<"Enter the second number: ";
+    // cin>>b;
+
+    // cout<<"DIVISON: "<<a/b;
+
+    // cout<<endl;
+
+    // int c,d;
+
+    // cout<<"Enter the first number: ";
+    // cin>>c;
+
+    // cout<<"Enter the second number: ";
+    // cin>>d;
+
+    // cout<<"DIVISON: "<<c/d;
+
+    // (e) MODULO
+
+    int a,b;
+    
     cout<<"Enter the first number: ";
     cin>>a;
 
     cout<<"Enter the second number: ";
     cin>>b;
 
-    cout<<"DIVISON: "<<a/b;
-
-    cout<<endl;
-
-    int c,d;
-
-    cout<<"Enter the first number: ";
-    cin>>c;
-
-    cout<<"Enter the second number: ";
-    cin>>d;
-
-    cout<<"DIVISON: "<<c/d;
+    cout<<"MODULO: "<<a%b;
 
     return 0;
 }
