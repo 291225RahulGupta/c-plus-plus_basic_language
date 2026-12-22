@@ -40,12 +40,21 @@ int main()
 
     // WAP to print numbers from 1 to n
 
-    int n = 8, i = 1;
+    // int n = 8, i = 1;
     
+    // do{
+    //     cout<<i<<" ";
+    //     i++;
+    // }while(i<=n);
+
+    // WAP to print sum of n natural number
+
+    int n = 10, i = 1, sum = 0;
     do{
-        cout<<i<<" ";
+        sum += i;
         i++;
     }while(i<=n);
+    cout<<sum;
 
     return 0;
 };
