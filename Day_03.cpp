@@ -75,15 +75,38 @@ int main(){
 
     // factorial of a number
     
-    int n, fact = 1;
+    // int n, fact = 1;
 
+    // cout<<"Enter the number: ";
+    // cin>>n;
+
+    // for(int i=1;i<=n;i++){
+    //     fact *= i;
+    // }
+    // cout<<fact;
+
+    // prime number
+
+    int num;
+    
     cout<<"Enter the number: ";
-    cin>>n;
+    cin>>num;
 
-    for(int i=1;i<=n;i++){
-        fact *= i;
+    if(num<2){
+        cout<<num<<" is not a prime number.";
     }
-    cout<<fact;
+    else{
+        for(int i=2;i<num;i++){
+            if(num%i==0){
+                cout<<num<<" is not a prime number.";
+                return 0;
+            }
+        }
+        cout<<num<<" is a prime number.";
+        
+    }
+
 
     return 0;
-};
+}
+     
