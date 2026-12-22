@@ -67,15 +67,30 @@ int main()
     // }
 
     // voter eligibility
-    int age;
-    cout<<"Enter your age: ";
-    cin>>age;
+    // int age;
+    // cout<<"Enter your age: ";
+    // cin>>age;
 
-    if(age>=18){
-        cout<<"Eligible for vote";
+    // if(age>=18){
+    //     cout<<"Eligible for vote";
+    // }
+    // else{
+    //     cout<<"Not Eligible for vote";
+    // }
+
+    // Number is postive, negative, zero
+    int num;
+    cout<<"Enter number: ";
+    cin>>num;
+    
+    if(num>0){
+        cout<<"Positive Number";
+    }
+    else if(num<0){
+        cout<<"Negative Number";
     }
     else{
-        cout<<"Not Eligible for vote";
+        cout<<"Zero";
     }
 
     return 0;
