@@ -40,19 +40,31 @@ int main()
     // }
 
     // compare two variable 
-    int a,b;
-    cout<<"Enter the first number: ";
-    cin>>a;
+    // int a,b;
+    // cout<<"Enter the first number: ";
+    // cin>>a;
 
-    cout<<"Enter the second number: ";
-    cin>>b;
+    // cout<<"Enter the second number: ";
+    // cin>>b;
 
-    if(a>b){
-        cout<<"First Number is Larger";
+    // if(a>b){
+    //     cout<<"First Number is Larger";
+    // }
+    // else{
+    //     cout<<"Second Number is Larger";
+    // }
+
+    // check a number is even or odd
+    int num;
+    cout<<"Enter the number: ";
+    cin>>num;
+
+    if(num%2==0){
+        cout<<"Even Number";
     }
     else{
-        cout<<"Second Number is Larger";
+        cout<<"Odd Number";
     }
-
+    
     return 0;
 };
