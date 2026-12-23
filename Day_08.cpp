@@ -154,15 +154,26 @@ int factorical(int num)
     return fact;
 }
 
+// int trailingZeroes(int num)
+// {
+//     int fact = factorical(num);
+    
+//     int count = 0;
+//     while(fact%10 == 0)
+//     {
+//         count++;
+//         fact /= 10;
+//     }
+//     return count;
+// }
+
 int trailingZeroes(int num)
 {
-    int fact = factorical(num);
-    
     int count = 0;
-    while(fact%10 == 0)
+    while(num>=5)
     {
-        count++;
-        fact /= 10;
+        count += num/5;
+        num /= 5;
     }
     return count;
 }
@@ -261,6 +272,14 @@ int main()
     // cout<<isArmstrongNumber(num,digit);
 
     // P(10) Trailing Zeroes in factotial Method (1)
+
+    // int num;
+    // cout<<"Enter the number: ";
+    // cin>>num;
+
+    // cout<<trailingZeroes(num);
+
+    // P(10) Trailing Zeroes in factotial Method (2)
 
     int num;
     cout<<"Enter the number: ";
