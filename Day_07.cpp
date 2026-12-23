@@ -34,6 +34,12 @@ int Sum(int num_1, int num_2)
     return num_1 + num_2;
 }
 
+void fun()
+{
+    cout<<"Hello"<<endl;
+    cout<<"I am Durgesh";
+}
+
 int main()
 {
     // int a,b;
@@ -49,11 +55,13 @@ int main()
     // cout<<prime(b-a)<<" ";
     // cout<<fact(b-a)<<endl;
 
-    int m,n;
-    cout<<"Enter the two number: ";
-    cin>>m>>n;
+    // int m,n;
+    // cout<<"Enter the two number: ";
+    // cin>>m>>n;
 
-    cout<<"Sum is: "<<Sum(m,n);
+    // cout<<"Sum is: "<<Sum(m,n);
+
+    fun();
 
     return 0;
 };
