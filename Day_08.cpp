@@ -184,6 +184,18 @@ bool isValidRectangle(int a, int b, int c, int d)
     else return false;
 }
 
+int totalMovesbyBishop(int A, int B)
+{
+    int total_Moves = 0;
+
+    total_Moves += min(8-A,8-B);
+    total_Moves += min(8-A,B-1);
+    total_Moves += min(A-1,8-B);
+    total_Moves += min(A-1,B-1);
+
+    return total_Moves;
+}
+
 
 
 int main()
@@ -295,11 +307,19 @@ int main()
 
     // P(11) Valid Rectangle
 
-    int a,b,c,d;
-    cout<<"Enter the four sides: ";
-    cin>>a>>b>>c>>d;
+    // int a,b,c,d;
+    // cout<<"Enter the four sides: ";
+    // cin>>a>>b>>c>>d;
 
-    cout<<isValidRectangle(a,b,c,d);
+    // cout<<isValidRectangle(a,b,c,d);
+
+    // P(12) Total moves for bishop
+
+    int a,b;
+    cout<<"Enter the pos of bishop: ";
+    cin>>a>>b;
+
+    cout<<"Total Moves: "<<totalMovesbyBishop(a,b);
 
     return 0;
 }
