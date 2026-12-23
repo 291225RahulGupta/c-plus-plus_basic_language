@@ -29,20 +29,31 @@ int fact(int num)
     return ans;
 }
 
+int Sum(int num_1, int num_2)
+{
+    return num_1 + num_2;
+}
+
 int main()
 {
-    int a,b;
+    // int a,b;
+    // cout<<"Enter the two number: ";
+    // cin>>a>>b;
+
+    // cout<<prime(a)<<" ";
+    // cout<<fact(a)<<endl;
+
+    // cout<<prime(b)<<" ";
+    // cout<<fact(b)<<endl;
+
+    // cout<<prime(b-a)<<" ";
+    // cout<<fact(b-a)<<endl;
+
+    int m,n;
     cout<<"Enter the two number: ";
-    cin>>a>>b;
+    cin>>m>>n;
 
-    cout<<prime(a)<<" ";
-    cout<<fact(a)<<endl;
-
-    cout<<prime(b)<<" ";
-    cout<<fact(b)<<endl;
-
-    cout<<prime(b-a)<<" ";
-    cout<<fact(b-a)<<endl;
+    cout<<"Sum is: "<<Sum(m,n);
 
     return 0;
 };
