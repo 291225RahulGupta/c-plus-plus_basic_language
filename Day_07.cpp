@@ -57,6 +57,15 @@ void Decrement(int &num)
     return ;
 }
 
+void swap(int &a, int &b)
+{
+    int c;
+    c = a;
+    a = b;
+    b = c;
+    return ;
+}
+
 int main()
 {
     // int a,b;
@@ -92,9 +101,18 @@ int main()
     // cout<<a;
 
     // pass by refernce
-    int a = 10;
-    Decrement(a);
-    cout<<a;
+    // int a = 10;
+    // Decrement(a);
+    // cout<<a;
+
+    // Swapping two number
+
+    int a,b;
+    cout<<"Enter two number: ";
+    cin>>a>>b;
+
+    swap(a,b);
+    cout<<a<<" "<<b;
 
     return 0;
 };
