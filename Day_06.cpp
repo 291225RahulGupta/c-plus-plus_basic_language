@@ -39,20 +39,37 @@ int main()
 
     // Another Method Decimal to Binary Conversion
 
+    // int num;
+    // cout<<"Enter the number in decimal Form: ";
+    // cin>>num;
+
+    // int rem, ans = 0, mul = 1;
+
+    // while(num)
+    // {
+    //     rem = num & 1;
+    //     num = num >> 1;
+    //     ans += rem*mul;
+    //     mul *= 10;
+    // }
+    // cout<<"Binary Form: "<<ans;
+
+    // Decimal to Octal Conversion
+
     int num;
-    cout<<"Enter the number in decimal Form: ";
+    cout<<"Enter the number in Decimal Form: ";
     cin>>num;
 
     int rem, ans = 0, mul = 1;
 
     while(num)
     {
-        rem = num & 1;
-        num = num >> 1;
+        rem = num % 8;
+        num /= 8;
         ans += rem*mul;
         mul *= 10;
     }
-    cout<<"Binary Form: "<<ans;
+    cout<<"Octal Form: "<<ans;
 
     return 0;
 };
