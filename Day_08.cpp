@@ -51,6 +51,11 @@ int reverse(int x)
     return ans;
 }
 
+bool isPowerOfTwo(int n)
+{
+    return ((n>0) && (((n)&(n-1)) == 0));
+}
+
 
 int main()
 {
@@ -81,11 +86,18 @@ int main()
 
     // P(3) Reverse Integer
 
-    int x;
-    cout<<"Enter the integer: ";
-    cin>>x;
+    // int x;
+    // cout<<"Enter the integer: ";
+    // cin>>x;
 
-    cout<<reverse(x);
+    // cout<<reverse(x);
 
+    // P(4) Power of Two Method(1)
+
+    int num;
+    cout<<"Enter the number: ";
+    cin>>num;
+
+    cout<<isPowerOfTwo(num);
     return 0;
 }
