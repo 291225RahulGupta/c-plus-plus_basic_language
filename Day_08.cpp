@@ -71,6 +71,16 @@ bool isPowerOfTwo(int n)
     return 1;
 }
 
+int mySqrt(int x)
+{
+    int count = 0;
+    for(int i=1;i<=x/i;i++)
+    {
+        count++;
+    }
+    return count;
+}
+
 
 
 int main()
@@ -116,11 +126,19 @@ int main()
 
     // cout<<isPowerOfTwo(num);
 
+    // int num;
+    // cout<<"Enter the number: ";
+    // cin>>num;
+
+    // cout<<isPowerOfTwo(num);
+
+    // P(5) sqrt(x)
+
     int num;
     cout<<"Enter the number: ";
     cin>>num;
 
-    cout<<isPowerOfTwo(num);
+    cout<<mySqrt(num);
 
     return 0;
 }
