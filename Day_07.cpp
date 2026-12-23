@@ -40,6 +40,11 @@ void fun()
     cout<<"I am Durgesh";
 }
 
+int mul(int num_1 , int num_2 = 5)
+{
+    return num_1*num_2;
+}
+
 int main()
 {
     // int a,b;
@@ -61,7 +66,13 @@ int main()
 
     // cout<<"Sum is: "<<Sum(m,n);
 
-    fun();
+    // fun();
+
+    // Deafult parameter Concept
+
+    int a = 10;
+    int ans = mul(a);
+    cout<<ans;
 
     return 0;
 };
