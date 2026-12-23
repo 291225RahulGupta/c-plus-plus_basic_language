@@ -144,6 +144,29 @@ bool isArmstrongNumber(int num, int digit)
     return ans == num;
 }
 
+int factorical(int num)
+{
+    int fact = 1;
+    for(int i=1;i<=num;i++)
+    {
+        fact *=i;
+    }
+    return fact;
+}
+
+int trailingZeroes(int num)
+{
+    int fact = factorical(num);
+    
+    int count = 0;
+    while(fact%10 == 0)
+    {
+        count++;
+        fact /= 10;
+    }
+    return count;
+}
+
 
 
 int main()
@@ -229,13 +252,21 @@ int main()
 
     // P(9) Armstrong Number
 
+    // int num;
+    // cout<<"Enter the number: ";
+    // cin>>num;
+
+    // int digit = countDigit(num);
+
+    // cout<<isArmstrongNumber(num,digit);
+
+    // P(10) Trailing Zeroes in factotial Method (1)
+
     int num;
     cout<<"Enter the number: ";
     cin>>num;
 
-    int digit = countDigit(num);
-
-    cout<<isArmstrongNumber(num,digit);
+    cout<<trailingZeroes(num);
 
     return 0;
 }
