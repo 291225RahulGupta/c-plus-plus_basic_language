@@ -81,6 +81,20 @@ int mySqrt(int x)
     return count;
 }
 
+bool isPalindrome(int x)
+{
+    if(x<0) return false;
+
+    int num = x, ans = 0, rem;
+    while(num)
+    {
+        rem = num%10;
+        num /= 10;
+        ans = ans*10+rem;
+    }
+    return ans == x;
+}
+
 
 
 int main()
@@ -134,11 +148,19 @@ int main()
 
     // P(5) sqrt(x)
 
+    // int num;
+    // cout<<"Enter the number: ";
+    // cin>>num;
+
+    // cout<<mySqrt(num);
+
+    // P(6) Check Palindrome Number
+
     int num;
-    cout<<"Enter the number: ";
+    cout<<"Enter the integer: ";
     cin>>num;
 
-    cout<<mySqrt(num);
+    cout<<isPalindrome(num);
 
     return 0;
 }
