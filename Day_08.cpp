@@ -95,6 +95,22 @@ bool isPalindrome(int x)
     return ans == x;
 }
 
+int bitwiseComplement(int n)
+{
+    if(n == 0) return 1;
+    int rem, ans = 0, mul = 1;
+
+    while(n)
+    {
+        rem = n%2;
+        rem = rem^1;
+        n /= 2;
+        ans = ans+rem*mul;
+        mul *= 2;
+    }
+    return ans;
+}
+
 
 
 int main()
@@ -156,11 +172,19 @@ int main()
 
     // P(6) Check Palindrome Number
 
+    // int num;
+    // cout<<"Enter the integer: ";
+    // cin>>num;
+
+    // cout<<isPalindrome(num);
+
+    // P(7) Complement of a number
+
     int num;
-    cout<<"Enter the integer: ";
+    cout<<"Enter the number: ";
     cin>>num;
 
-    cout<<isPalindrome(num);
+    cout<<bitwiseComplement(num);
 
     return 0;
 }
