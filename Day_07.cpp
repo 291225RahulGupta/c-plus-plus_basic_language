@@ -51,6 +51,12 @@ void Increment(int num)
     return ;
 }
 
+void Decrement(int &num)
+{
+    num--;
+    return ;
+}
+
 int main()
 {
     // int a,b;
@@ -81,8 +87,13 @@ int main()
     // cout<<ans;
 
     // pass by value
+    // int a = 10;
+    // Increment(a);
+    // cout<<a;
+
+    // pass by refernce
     int a = 10;
-    Increment(a);
+    Decrement(a);
     cout<<a;
 
     return 0;
