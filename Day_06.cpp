@@ -3,22 +3,39 @@ using namespace std;
 
 int main()
 {
+    // Decimal to Binary Conversion
 
-    int num;
-    cout<<"Enter the number in Decimal form: ";
-    cin>>num;
+    // int num;
+    // cout<<"Enter the number in Decimal form: ";
+    // cin>>num;
 
-    int rem, mul = 1, ans = 0;
+    // int rem, mul = 1, ans = 0;
 
-    while(num)
-    {
-        rem = num%2;
-        num /= 2;
-        ans += rem*mul;
-        mul *= 10;
-    }
-    cout<<"Binary Form: "<<ans;
+    // while(num)
+    // {
+    //     rem = num%2;
+    //     num /= 2;
+    //     ans += rem*mul;
+    //     mul *= 10;
+    // }
+    // cout<<"Binary Form: "<<ans;
 
+    // Binary to Decimal Conversion
+
+    // int num;
+    // cout<<"Enter the number in Binary Number: ";
+    // cin>>num;
+
+    // int rem , ans = 0, mul = 1;
+
+    // while(num)
+    // {
+    //     rem = num%10;
+    //     num /= 10;
+    //     ans += rem*mul;
+    //     mul *= 2;
+    // }
+    // cout<<"Decimal Form: "<<ans;
 
     return 0;
 };
