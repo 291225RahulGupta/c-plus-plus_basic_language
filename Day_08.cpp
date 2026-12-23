@@ -116,6 +116,34 @@ char convert_a_to_A(char c)
     return c-'a'+'A';
 }
 
+int countDigit(int n)
+{
+    int count = 0;
+    while(n)
+    {
+        count++;
+        n /= 10;
+    }
+    return count;
+}
+
+bool isArmstrongNumber(int num, int digit)
+{
+    int n = num, rem , ans = 0;
+    while(n)
+    {
+        rem = n%10;
+        n /= 10;
+        int power = 1;
+        for(int i=1;i<=digit;i++)
+        {
+            power *= rem;
+        }
+        ans += power;
+    }
+    return ans == num;
+}
+
 
 
 int main()
@@ -193,11 +221,21 @@ int main()
 
     // P(8) Convert 'a' to 'A'
     
-    char name;
-    cout<<"Enter any alphabet: ";
-    cin>>name;
+    // char name;
+    // cout<<"Enter any alphabet: ";
+    // cin>>name;
 
-    cout<<convert_a_to_A(name);
+    // cout<<convert_a_to_A(name);
+
+    // P(9) Armstrong Number
+
+    int num;
+    cout<<"Enter the number: ";
+    cin>>num;
+
+    int digit = countDigit(num);
+
+    cout<<isArmstrongNumber(num,digit);
 
     return 0;
 }
