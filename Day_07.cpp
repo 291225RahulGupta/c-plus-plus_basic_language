@@ -45,6 +45,12 @@ int mul(int num_1 , int num_2 = 5)
     return num_1*num_2;
 }
 
+void Increment(int num)
+{
+    num++;
+    return ;
+}
+
 int main()
 {
     // int a,b;
@@ -70,9 +76,14 @@ int main()
 
     // Deafult parameter Concept
 
+    // int a = 10;
+    // int ans = mul(a);
+    // cout<<ans;
+
+    // pass by value
     int a = 10;
-    int ans = mul(a);
-    cout<<ans;
+    Increment(a);
+    cout<<a;
 
     return 0;
 };
