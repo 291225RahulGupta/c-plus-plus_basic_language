@@ -73,21 +73,52 @@ int main()
 
     // Octal to Decimal Conversion
 
-    int num;
-    cout<<"Enter the number in Octal Form: ";
-    cin>>num;
+    // int num;
+    // cout<<"Enter the number in Octal Form: ";
+    // cin>>num;
     
+    // int rem, ans = 0, mul = 1;
+
+    // while(num)
+    // {
+    //     rem = num % 10;
+    //     num /= 10;
+    //     ans += rem*mul;
+    //     mul *= 8;
+    // }
+    // cout<<"Decimal Form: "<<ans;
+
+    // Binary to Octal Conversion (Binary->Decimal->Octal)
+    
+    int num;
+    cout<<"Enter the number in Binary form: ";
+    cin>>num;
+
     int rem, ans = 0, mul = 1;
 
+    // Binary to Decimal
     while(num)
     {
         rem = num % 10;
         num /= 10;
         ans += rem*mul;
-        mul *= 8;
+        mul *= 2;
     }
-    cout<<"Decimal Form: "<<ans;
-    
+
+    // Decimal to Octal;
+    int rem_1, ans_1 = 0, mul_1 = 1;
+
+    while(ans)
+    {
+        rem_1 = ans % 8;
+        ans /= 8;
+        ans_1 += rem_1*mul_1;
+        mul_1 *= 10;
+    }
+    cout<<"Binary to Octal Conversion: "<<ans_1;
+
+
+
 
     return 0;
 };
