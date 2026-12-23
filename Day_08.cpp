@@ -37,6 +37,21 @@ bool isLeapYear(int year)
     else return false;
 }
 
+int reverse(int x)
+{
+    int ans = 0, rem;
+    while(x!=0)
+    {
+        rem = x%10;
+        x /= 10;
+        if((ans>INT8_MAX/10) || (ans<INT8_MIN/10))
+        return 0;
+        ans = ans*10+rem;
+    }
+    return ans;
+}
+
+
 int main()
 {
 
@@ -58,11 +73,19 @@ int main()
 
     // p(2) Given year is a leap year or not
 
-    int year;
-    cout<<"Enter the year in 4-digits: ";
-    cin>>year;
+    // int year;
+    // cout<<"Enter the year in 4-digits: ";
+    // cin>>year;
 
-    cout<<isLeapYear(year);
+    // cout<<isLeapYear(year);
+
+    // P(3) Reverse Integer
+
+    int x;
+    cout<<"Enter the integer: ";
+    cin>>x;
+
+    cout<<reverse(x);
 
     return 0;
 }
