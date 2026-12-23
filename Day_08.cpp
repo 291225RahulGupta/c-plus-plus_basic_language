@@ -30,6 +30,13 @@ int addDigits(int num)
     return (num%9);
 }
 
+bool isLeapYear(int year)
+{
+    if(year % 400 == 0) return true;
+    else if((year % 4 == 0) && (year % 100 != 0)) return true;
+    else return false;
+}
+
 int main()
 {
 
@@ -43,11 +50,19 @@ int main()
 
     // Another Method of P(1)
 
-    int num;
-    cout<<"Enter the number: ";
-    cin>>num;
+    // int num;
+    // cout<<"Enter the number: ";
+    // cin>>num;
 
-    cout<<addDigits(num);
+    // cout<<addDigits(num);
+
+    // p(2) Given year is a leap year or not
+
+    int year;
+    cout<<"Enter the year in 4-digits: ";
+    cin>>year;
+
+    cout<<isLeapYear(year);
 
     return 0;
 }
