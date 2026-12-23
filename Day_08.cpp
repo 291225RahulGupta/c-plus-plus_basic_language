@@ -111,6 +111,11 @@ int bitwiseComplement(int n)
     return ans;
 }
 
+char convert_a_to_A(char c)
+{
+    return c-'a'+'A';
+}
+
 
 
 int main()
@@ -180,11 +185,19 @@ int main()
 
     // P(7) Complement of a number
 
-    int num;
-    cout<<"Enter the number: ";
-    cin>>num;
+    // int num;
+    // cout<<"Enter the number: ";
+    // cin>>num;
 
-    cout<<bitwiseComplement(num);
+    // cout<<bitwiseComplement(num);
+
+    // P(8) Convert 'a' to 'A'
+    
+    char name;
+    cout<<"Enter any alphabet: ";
+    cin>>name;
+
+    cout<<convert_a_to_A(name);
 
     return 0;
 }
