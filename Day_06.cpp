@@ -37,5 +37,22 @@ int main()
     // }
     // cout<<"Decimal Form: "<<ans;
 
+    // Another Method Decimal to Binary Conversion
+
+    int num;
+    cout<<"Enter the number in decimal Form: ";
+    cin>>num;
+
+    int rem, ans = 0, mul = 1;
+
+    while(num)
+    {
+        rem = num & 1;
+        num = num >> 1;
+        ans += rem*mul;
+        mul *= 10;
+    }
+    cout<<"Binary Form: "<<ans;
+
     return 0;
 };
