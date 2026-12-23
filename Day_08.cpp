@@ -196,6 +196,12 @@ int totalMovesbyBishop(int A, int B)
     return total_Moves;
 }
 
+bool canWinNim(int n)
+{
+    if(n%4==0) return 0;
+    else return 1;
+}
+
 
 
 int main()
@@ -315,11 +321,19 @@ int main()
 
     // P(12) Total moves for bishop
 
-    int a,b;
-    cout<<"Enter the pos of bishop: ";
-    cin>>a>>b;
+    // int a,b;
+    // cout<<"Enter the pos of bishop: ";
+    // cin>>a>>b;
 
-    cout<<"Total Moves: "<<totalMovesbyBishop(a,b);
+    // cout<<"Total Moves: "<<totalMovesbyBishop(a,b);
+
+    // P(13) Nim Game
+
+    int num;
+    cout<<"Enter the number: ";
+    cin>>num;
+
+    cout<<canWinNim(num);
 
     return 0;
 }
