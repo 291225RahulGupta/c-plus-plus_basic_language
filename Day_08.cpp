@@ -178,6 +178,12 @@ int trailingZeroes(int num)
     return count;
 }
 
+bool isValidRectangle(int a, int b, int c, int d)
+{
+    if(((a==b)&&(c==d)) || ((a==c)&&(b==d)) || ((a==d)&&(b==c))) return true;
+    else return false;
+}
+
 
 
 int main()
@@ -281,11 +287,19 @@ int main()
 
     // P(10) Trailing Zeroes in factotial Method (2)
 
-    int num;
-    cout<<"Enter the number: ";
-    cin>>num;
+    // int num;
+    // cout<<"Enter the number: ";
+    // cin>>num;
 
-    cout<<trailingZeroes(num);
+    // cout<<trailingZeroes(num);
+
+    // P(11) Valid Rectangle
+
+    int a,b,c,d;
+    cout<<"Enter the four sides: ";
+    cin>>a>>b>>c>>d;
+
+    cout<<isValidRectangle(a,b,c,d);
 
     return 0;
 }
