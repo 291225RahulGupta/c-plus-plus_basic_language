@@ -56,20 +56,38 @@ int main()
 
     // Decimal to Octal Conversion
 
-    int num;
-    cout<<"Enter the number in Decimal Form: ";
-    cin>>num;
+    // int num;
+    // cout<<"Enter the number in Decimal Form: ";
+    // cin>>num;
 
+    // int rem, ans = 0, mul = 1;
+
+    // while(num)
+    // {
+    //     rem = num % 8;
+    //     num /= 8;
+    //     ans += rem*mul;
+    //     mul *= 10;
+    // }
+    // cout<<"Octal Form: "<<ans;
+
+    // Octal to Decimal Conversion
+
+    int num;
+    cout<<"Enter the number in Octal Form: ";
+    cin>>num;
+    
     int rem, ans = 0, mul = 1;
 
     while(num)
     {
-        rem = num % 8;
-        num /= 8;
+        rem = num % 10;
+        num /= 10;
         ans += rem*mul;
-        mul *= 10;
+        mul *= 8;
     }
-    cout<<"Octal Form: "<<ans;
+    cout<<"Decimal Form: "<<ans;
+    
 
     return 0;
 };
